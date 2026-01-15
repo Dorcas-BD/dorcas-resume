@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorcas Bamisile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.9;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 1;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+
+        .job, .education-item, .project {
+            margin-bottom: 25px;
+        }
+
+        .job h3, .education-item h3, .project h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 5px;
+        }
+
+        .job-title, .degree {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .date {
+            color: #999;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .job ul, .project ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .job li, .project li {
+            margin-bottom: 8px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+
+        .visitor-counter {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-top: 1px solid #e9ecef;
+            color: #666;
+        }
+
+        .visitor-counter .count {
+            font-size: 1.5em;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Dorcas Bamisile</h1>
+            <p>Cloud Engineer | Solutions Architect | Software Engineer</p>
+            <div class="contact-info">
+                <a href="mailto:bamisiledorcas@gmail.com">📧 bamisiledorcas@gmail.com</a>
+                <a href="https://linkedin.com/in/dorcasbamisile" target="_blank">💼 LinkedIn</a>
+                <a href="https://github.com/Dorcas-BD" target="_blank">💻 GitHub</a>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>Summary</h2>
+                <p>AWS Certified Solutions Architect and Cloud Practitioner with expertise in designing and implementing scalable cloud solutions. Experienced Software Engineer specializing in frontend development with React, TypeScript, and serverless architectures. Proven track record of optimizing application performance by 70%, implementing secure CRUD operations with role-based access control, and delivering cloud-native solutions. Passionate about bridging the gap between development and cloud infrastructure, with hands-on experience in AWS services including Lambda, S3, CloudFront, DynamoDB, and API Gateway. Currently pursuing advanced cloud engineering skills through AltSchool Africa's Diploma program.</p>
+            </div>
+
+            <div class="section">
+                <h2>Experience</h2>
+                
+                <div class="job">
+                    <h3>Vascon Solutions, Lagos</h3>
+                    <div class="job-title">Software Engineer</div>
+                    <div class="date">April 2024 - April 2025</div>
+                    <ul>
+                        <li>Refactored existing codebase from 465 to 98 lines, boosting performance, maintainability, and code efficiency by 70%</li>
+                        <li>Implemented Storybook libraries and documented over 60 components for easy onboarding of new developers</li>
+                        <li>Enhanced form performance by 30% by integrating a Rich Text Editor with table feature</li>
+                        <li>Developed CRUD functionality with role-based access control, enabling 100% secure data management</li>
+                        <li>Collaborated in an 8-member Agile team, contributing to 5+ sprints and reviewing PRs for code quality</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <h3>Uptick Talent, Remote</h3>
+                    <div class="job-title">Frontend Engineer Fellow</div>
+                    <div class="date">September 2023 - December 2023</div>
+                    <ul>
+                        <li>Engineered complete Figma-to-React conversion using React, TypeScript, and Tailwind CSS</li>
+                        <li>Integrated 4+ REST APIs to enhance seamless front-end and back-end communication</li>
+                        <li>Optimised API data handling with React Query, improving response time by 30%</li>
+                        <li>Deployed 10+ reusable TypeScript components with over 80% test coverage using Jest and React Testing Library</li>
+                        <li>Boosted website performance by 35% using asset optimisation and accessibility best practices</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <h3>Health Information System, Ife</h3>
+                    <div class="job-title">Frontend Developer Intern</div>
+                    <div class="date">July 2021 - December 2021</div>
+                    <ul>
+                        <li>Collaborated in fast-paced environment to gather design requirements and test applications, increasing project efficiency by 20%</li>
+                        <li>Developed responsive, cross-browser frontend applications, enhancing UX across 4+ devices and browsers</li>
+                        <li>Mentored 5 SIWES students in frontend basics, helping them refine technical skills</li>
+                        <li>Researched and documented software requirements, contributing to 80% of project design and implementation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Education</h2>
+                
+                <div class="education-item">
+                    <h3>Obafemi Awolowo University (OAU)</h3>
+                    <div class="degree">Bachelor of Science in Computer Science with Mathematics</div>
+                    <div class="date">April 2017 - August 2023</div>
+                </div>
+
+                <div class="education-item">
+                    <h3>AltSchool Africa</h3>
+                    <div class="degree">Diploma in Cloud Engineering</div>
+                    <div class="date">June 2025 - June 2026</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Projects</h2>
+                
+                <div class="project">
+                    <h3>Cloud Resume Challenge</h3>
+                    <div class="date">2025</div>
+                    <ul>
+                        <li>Built serverless resume website using S3, CloudFront, and Certificate Manager</li>
+                        <li>Implemented visitor counter using API Gateway, Lambda (Python), and DynamoDB</li>
+                        <li>Created CI/CD pipeline with GitHub Actions for automated deployments to AWS</li>
+                        <li>Configured infrastructure in AWS Europe (Stockholm) region</li>
+                    </ul>
+                </div>
+
+
+                <div class="project">
+                    <h3>Willowsage Shopping Site</h3>
+                    <div class="date">Intermediate</div>
+                    <ul>
+                        <li>Built e-commerce platform with React and TypeScript</li>
+                        <li>Integrated payment processing and shopping cart functionality</li>
+                        <li>Implemented product catalog with search and filter capabilities</li>
+                    </ul>
+                </div>
+
+                <div class="project">
+                    <h3>Farm Logistics Website</h3>
+                    <div class="date">Beginner</div>
+                    <ul>
+                        <li>Developed web application for agricultural logistics management</li>
+                        <li>Created user-friendly interface for farmers and logistics providers</li>
+                        <li>Implemented real-time tracking and communication features</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">React.js</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">React Native</span>
+                    <span class="skill-tag">HTML5 & CSS3</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">Material UI</span>
+                    <span class="skill-tag">AWS (S3, Lambda, CloudFront, DynamoDB)</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Jest & React Testing Library</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">Agile/Scrum</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Certifications</h2>
+                <div class="education-item">
+                    <h3>AWS Certified Solutions Architect - Associate</h3>
+                    <div class="date">January, 2026</div>
+                </div>
+                <div class="education-item">
+                    <h3>AWS Certified Cloud Practitioner</h3>
+                    <div class="date">November, 2025</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="visitor-counter">
+            <p>Visitor Count: <span class="count" id="visitor-count">Loading...</span></p>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = 'https://dufaysemne.execute-api.eu-north-1.amazonaws.com/prod';
+
+        async function updateVisitorCount() {
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST'
+                });
+                const data = await response.json();
+                document.getElementById('visitor-count').textContent = data.count;
+            } catch (error) {
+                console.error('Error fetching visitor count:', error);
+                document.getElementById('visitor-count').textContent = 'Error loading count';
+            }
+        }
+
+        // Update visitor count when page loads
+        updateVisitorCount();
+    </script>
+</body>
+</html>
